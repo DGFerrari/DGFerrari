@@ -47,6 +47,7 @@ Si quieres echarles un vistazo e inspirarte (¡o usar mi código!), eres totalme
 ### Frameworks
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%20?style=for-the-badge&logo=Bootstrap&logoColor=white&color=purple)   
 ![Angular](https://img.shields.io/badge/Angular-%20?style=for-the-badge&logo=angular&logoColor=white&color=red)    
+![Laravel](https://img.shields.io/badge/Laravel-%20?style=for-the-badge&logo=laravel&logoColor=white&color=darkred)    
 
 ### Herramientas
 ![VisualStudioCode](https://img.shields.io/badge/Visual%20Studio%20Code-%20?style=for-the-badge&color=blue) 
